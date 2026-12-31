@@ -13,22 +13,17 @@
   header p { margin-top: 10px; font-size: 1.2em; }
   .btn { display: inline-block; margin-top: 20px; background: #25d366; color: white; padding: 14px 28px; border-radius: 30px; text-decoration: none; font-weight: bold; }
   nav { position: sticky; top: 0; z-index: 10; background: white; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; padding: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-  nav a { background: #1b7f3b; color: white; text-decoration: none; padding: 10px 20px; border-radius: 25px; font-weight: bold; }
+  nav a { background: #1b7f3b; color: white; text-decoration: none; padding: 10px 18px; border-radius: 25px; font-weight: bold; }
   section { max-width: 900px; margin: 30px auto; padding: 0 20px; text-align: center; scroll-margin-top: 70px; }
   h2 { color: #1b7f3b; margin-bottom: 20px; font-size: 1.8em; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .card { background: white; border-radius: 14px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
-  .card img { width: 100%; height: 160px; object-fit: cover; display: block; }
-  .card .icon { font-size: 3em; padding-top: 20px; }
-  .card h3 { margin: 12px 0 5px; }
-  .price { color: #1b7f3b; font-weight: bold; padding-bottom: 15px; }
   details { background: white; border-radius: 14px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); margin-bottom: 14px; overflow: hidden; text-align: left; }
   summary { cursor: pointer; padding: 18px 20px; font-weight: bold; font-size: 1.2em; list-style: none; color: #1b7f3b; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: " ▼"; float: right; }
   details[open] summary::after { content: " ▲"; }
+  .hero { width: 100%; height: 200px; object-fit: cover; display: block; }
   .item { display: flex; justify-content: space-between; padding: 12px 20px; border-top: 1px solid #e3f1e3; }
-  .item span:last-child { color: #1b7f3b; font-weight: bold; }
+  .item span:last-child { color: #1b7f3b; font-weight: bold; white-space: nowrap; margin-left: 10px; }
   footer { background: #1b7f3b; color: white; text-align: center; padding: 25px; margin-top: 40px; }
   .float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; padding: 14px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
 </style>
@@ -45,37 +40,69 @@
   <a href="#chicken">Chicken</a>
   <a href="#meat">Meat</a>
   <a href="#fish">Fish</a>
+  <a href="#sides">Sides</a>
   <a href="#drinks">Drinks</a>
 </nav>
 
 <section id="chicken">
   <h2>Chicken</h2>
-  <div class="grid">
-    <div class="card"><img src="fried-chicken.jpg.jpeg" alt="Fried Chicken"><h3>Fried Chicken</h3><p class="price">4,500 RWF</p></div>
-    <div class="card"><div class="icon">🍔</div><h3>Chicken Burger</h3><p class="price">3,500 RWF</p></div>
-    <div class="card"><div class="icon">🍢</div><h3>Chicken Tikka</h3><p class="price">5,000 RWF</p></div>
-    <div class="card"><div class="icon">🍗</div><h3>Grilled Chicken</h3><p class="price">5,500 RWF</p></div>
-  </div>
+  <details open>
+    <summary>🍗 Chicken Menu</summary>
+    <img class="hero" src="fried-chicken.jpg.jpeg" alt="Fried Chicken">
+    <div class="item"><span>Fried Chicken</span><span>4,500 RWF</span></div>
+    <div class="item"><span>Chicken Burger</span><span>3,500 RWF</span></div>
+    <div class="item"><span>Chicken Tikka</span><span>5,000 RWF</span></div>
+    <div class="item"><span>Grilled Chicken</span><span>5,500 RWF</span></div>
+    <div class="item"><span>Chicken Wings</span><span>4,000 RWF</span></div>
+    <div class="item"><span>Chicken Nuggets</span><span>3,500 RWF</span></div>
+    <div class="item"><span>Chicken Shawarma</span><span>3,500 RWF</span></div>
+    <div class="item"><span>Chicken Brochettes</span><span>3,000 RWF</span></div>
+    <div class="item"><span>Chicken Sandwich</span><span>3,000 RWF</span></div>
+    <div class="item"><span>Chicken and Rice</span><span>5,000 RWF</span></div>
+  </details>
 </section>
 
 <section id="meat">
   <h2>Meat</h2>
-  <div class="grid">
-    <div class="card"><img src="burger.jpg.jpeg" alt="Beef Burger"><h3>Beef Burger</h3><p class="price">3,500 RWF</p></div>
-    <div class="card"><div class="icon">🍢</div><h3>Beef Brochettes</h3><p class="price">3,000 RWF</p></div>
-    <div class="card"><div class="icon">🥩</div><h3>Grilled Steak</h3><p class="price">7,000 RWF</p></div>
-    <div class="card"><div class="icon">🌭</div><h3>Beef Sausage</h3><p class="price">2,500 RWF</p></div>
-  </div>
+  <details open>
+    <summary>🥩 Meat Menu</summary>
+    <img class="hero" src="burger.jpg.jpeg" alt="Beef Burger">
+    <div class="item"><span>Beef Burger</span><span>3,500 RWF</span></div>
+    <div class="item"><span>Cheeseburger</span><span>4,000 RWF</span></div>
+    <div class="item"><span>Beef Brochettes</span><span>3,000 RWF</span></div>
+    <div class="item"><span>Grilled Steak</span><span>7,000 RWF</span></div>
+    <div class="item"><span>Beef Sausage</span><span>2,500 RWF</span></div>
+    <div class="item"><span>Beef Shawarma</span><span>4,000 RWF</span></div>
+    <div class="item"><span>Goat Brochettes</span><span>3,000 RWF</span></div>
+    <div class="item"><span>Meatballs</span><span>4,500 RWF</span></div>
+  </details>
 </section>
 
 <section id="fish">
   <h2>Fish</h2>
-  <div class="grid">
-    <div class="card"><img src="fries.jpg.jpeg" alt="Fish and Chips"><h3>Fish & Chips</h3><p class="price">5,500 RWF</p></div>
-    <div class="card"><div class="icon">🐟</div><h3>Fried Fish</h3><p class="price">5,000 RWF</p></div>
-    <div class="card"><div class="icon">🍣</div><h3>Grilled Tilapia</h3><p class="price">6,500 RWF</p></div>
-    <div class="card"><div class="icon">🥪</div><h3>Fish Sandwich</h3><p class="price">3,500 RWF</p></div>
-  </div>
+  <details open>
+    <summary>🐟 Fish Menu</summary>
+    <img class="hero" src="fries.jpg.jpeg" alt="Fish and Chips">
+    <div class="item"><span>Fish and Chips</span><span>5,500 RWF</span></div>
+    <div class="item"><span>Fried Fish</span><span>5,000 RWF</span></div>
+    <div class="item"><span>Grilled Tilapia</span><span>6,500 RWF</span></div>
+    <div class="item"><span>Fish Sandwich</span><span>3,500 RWF</span></div>
+    <div class="item"><span>Fish Fingers</span><span>4,000 RWF</span></div>
+  </details>
+</section>
+
+<section id="sides">
+  <h2>Starters and Sides</h2>
+  <details open>
+    <summary>🍟 Sides Menu</summary>
+    <div class="item"><span>French Fries</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Cheesy Fries</span><span>2,500 RWF</span></div>
+    <div class="item"><span>Garden Salad</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Coleslaw</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Onion Rings</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Garlic Bread</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Steamed Rice</span><span>1,500 RWF</span></div>
+  </details>
 </section>
 
 <section id="drinks">
@@ -114,7 +141,7 @@
   </details>
 
   <details>
-    <summary>💧 Water & Tea</summary>
+    <summary>💧 Water and Tea</summary>
     <div class="item"><span>Water</span><span>500 RWF</span></div>
     <div class="item"><span>Tea</span><span>1,000 RWF</span></div>
     <div class="item"><span>Spiced Tea</span><span>1,200 RWF</span></div>
