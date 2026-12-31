@@ -1,23 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Palm Restaurant</title>
-   <style>
-  body { font-family: Arial; text-align: center; background: #fff8f0; }
-  a { background: #25d366; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abu Hussein - Fried Chicken & Burgers</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #f4fbf4; color: #1b3a1b; }
+  header { background: linear-gradient(135deg, #1b7f3b, #35b05a); color: white; text-align: center; padding: 60px 20px; }
+  header h1 { font-size: 2.6em; }
+  header p { margin-top: 10px; font-size: 1.2em; }
+  .btn { display: inline-block; margin-top: 20px; background: #25d366; color: white; padding: 14px 28px; border-radius: 30px; text-decoration: none; font-weight: bold; }
+  section { max-width: 900px; margin: 30px auto; padding: 0 20px; text-align: center; }
+  h2 { color: #1b7f3b; margin-bottom: 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .card { background: white; border-radius: 14px; padding: 20px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); }
+  .card .icon { font-size: 2.5em; }
+  .card h3 { margin: 10px 0 5px; }
+  .price { color: #1b7f3b; font-weight: bold; }
+  footer { background: #1b7f3b; color: white; text-align: center; padding: 25px; margin-top: 40px; }
+  .float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; padding: 14px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
 </style>
 </head>
 <body>
-    
-    <h1>Palm Restaurant</h1>
-    <p>best food in Kigali</p><img src="chicken.jpg" alt="Grilled Chicken" style="width:100%; max-width:400px; border-radius:8px;"><h2>Menu</h2>
-<ul>
-  <li>Grilled Chicken - 5,000 RWF</li>
-  <li>Brochettes - 3,000 RWF</li>
-  <li>Fresh Juice - 1,500 RWF</li>
-</ul>
-<a href="https://wa.me/250796494819">Chat on Whatsapp</a>
+
+<header>
+  <h1>Abu Hussein</h1>
+  <p>Crispy fried chicken, burgers and fries</p>
+  <a class="btn" href="https://wa.me/250796494819">Order on WhatsApp</a>
+</header>
+
+<section>
+  <h2>Our Menu</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🍗</div><h3>Fried Chicken</h3><p class="price">4,500 RWF</p></div>
+    <div class="card"><div class="icon">🍔</div><h3>Beef Burger</h3><p class="price">3,500 RWF</p></div>
+    <div class="card"><div class="icon">🍟</div><h3>French Fries</h3><p class="price">1,500 RWF</p></div>
+    <div class="card"><div class="icon">🥤</div><h3>Soft Drink</h3><p class="price">1,000 RWF</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Opening Hours</h2>
+  <p>Every day: 10:00 - 22:00</p>
+</section>
+
+<section>
+  <h2>Find Us</h2>
+  <p>Kigali, Rwanda</p>
+</section>
+
+<footer>
+  <p>Abu Hussein Restaurant</p>
+  <p>Call or WhatsApp to order</p>
+</footer>
+
+<a class="float" href="https://wa.me/250796494819">WhatsApp</a>
+
 </body>
 </html>
