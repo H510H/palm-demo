@@ -22,6 +22,13 @@
   .card .icon { font-size: 3em; padding-top: 20px; }
   .card h3 { margin: 12px 0 5px; }
   .price { color: #1b7f3b; font-weight: bold; padding-bottom: 15px; }
+  details { background: white; border-radius: 14px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); margin-bottom: 14px; overflow: hidden; text-align: left; }
+  summary { cursor: pointer; padding: 18px 20px; font-weight: bold; font-size: 1.2em; list-style: none; color: #1b7f3b; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: " ▼"; float: right; }
+  details[open] summary::after { content: " ▲"; }
+  .item { display: flex; justify-content: space-between; padding: 12px 20px; border-top: 1px solid #e3f1e3; }
+  .item span:last-child { color: #1b7f3b; font-weight: bold; }
   footer { background: #1b7f3b; color: white; text-align: center; padding: 25px; margin-top: 40px; }
   .float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; padding: 14px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
 </style>
@@ -73,12 +80,45 @@
 
 <section id="drinks">
   <h2>Drinks</h2>
-  <div class="grid">
-    <div class="card"><img src="drink.jpg.jpeg" alt="Soft Drink"><h3>Soft Drink</h3><p class="price">1,000 RWF</p></div>
-    <div class="card"><div class="icon">🧃</div><h3>Fresh Juice</h3><p class="price">1,500 RWF</p></div>
-    <div class="card"><div class="icon">💧</div><h3>Water</h3><p class="price">500 RWF</p></div>
-    <div class="card"><div class="icon">☕</div><h3>Tea / Coffee</h3><p class="price">1,000 RWF</p></div>
-  </div>
+
+  <details>
+    <summary>🥤 Soft Drinks</summary>
+    <div class="item"><span>Coca-Cola</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Fanta Orange</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Fanta Citron</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Mirinda</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Sprite</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Pepsi</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Stoney</span><span>1,000 RWF</span></div>
+  </details>
+
+  <details>
+    <summary>🧃 Fresh Juice</summary>
+    <div class="item"><span>Mango</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Pineapple</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Pomegranate</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Passion Fruit</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Avocado</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Mixed Fruit</span><span>2,000 RWF</span></div>
+  </details>
+
+  <details>
+    <summary>☕ Coffee</summary>
+    <div class="item"><span>Espresso</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Americano</span><span>1,500 RWF</span></div>
+    <div class="item"><span>Cappuccino</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Latte</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Mocha</span><span>2,500 RWF</span></div>
+    <div class="item"><span>Macchiato</span><span>2,000 RWF</span></div>
+    <div class="item"><span>Flat White</span><span>2,000 RWF</span></div>
+  </details>
+
+  <details>
+    <summary>💧 Water & Tea</summary>
+    <div class="item"><span>Water</span><span>500 RWF</span></div>
+    <div class="item"><span>Tea</span><span>1,000 RWF</span></div>
+    <div class="item"><span>Spiced Tea</span><span>1,200 RWF</span></div>
+  </details>
 </section>
 
 <section>
